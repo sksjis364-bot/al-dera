@@ -1,413 +1,348 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>مؤسسة الدقة كلين | خدمة تليق ببيتك</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
-  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="مؤسسة الدرع لخدمات تسليك المجاري وشفط البيارات في الإمارات على مدار 24 ساعة بسرعة واستجابة فورية." />
+  <title>مؤسسة الدرع | لخدمات تسليك المجاري وشفط البيارات في الإمارات</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --primary: #0284c7;
-      --primary-dark: #0369a1;
-      --accent: #10b981;
-      --text-main: #0f172a;
-      --text-muted: #64748b;
+      --primary: #0f3d5e;
+      --primary-dark: #09273d;
+      --accent: #0ea5e9;
+      --whatsapp: #16a34a;
+      --whatsapp-dark: #15803d;
       --bg-light: #f8fafc;
+      --text-dark: #1e293b;
+      --text-muted: #64748b;
       --white: #ffffff;
-      --card-border: #e2e8f0;
-      --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
-      --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.07);
+      --border: #e2e8f0;
+      --shadow: 0 10px 25px rgba(15, 61, 94, 0.08);
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      font-family: 'Cairo', sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
+      font-family: "Cairo", sans-serif;
       background-color: var(--bg-light);
-      color: var(--text-main);
-      line-height: 1.6;
+      color: var(--text-dark);
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
     }
 
     .container {
-      max-width: 1100px;
+      width: 100%;
+      max-width: 1140px;
       margin: 0 auto;
-      padding: 0 1.25rem;
+      padding: 0 20px;
     }
 
     /* Header */
     header {
-      background: var(--white);
-      border-bottom: 1px solid var(--card-border);
+      background-color: var(--white);
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
       position: sticky;
       top: 0;
-      z-index: 50;
+      z-index: 100;
     }
+
     .nav-wrapper {
       display: flex;
-      justify-content: space-between;
       align-items: center;
-      height: 70px;
+      justify-content: space-between;
+      min-height: 74px;
+      gap: 16px;
+      flex-wrap: wrap;
     }
-    .logo {
-      font-size: 1.25rem;
+
+    .brand {
+      font-size: 1.35rem;
       font-weight: 800;
       color: var(--primary);
-      text-decoration: none;
+    }
+
+    .nav-links {
       display: flex;
-      flex-direction: column;
-    }
-    .logo small {
-      font-size: 0.75rem;
-      color: var(--text-muted);
-      font-weight: 400;
-    }
-    nav a {
-      margin-left: 1.5rem;
-      text-decoration: none;
-      color: var(--text-main);
+      align-items: center;
+      gap: 20px;
+      list-style: none;
       font-weight: 600;
-      transition: color 0.2s;
+      font-size: 0.95rem;
     }
-    nav a:hover {
-      color: var(--primary);
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
     }
 
     /* Buttons */
     .btn {
       display: inline-flex;
       align-items: center;
-      gap: 0.5rem;
-      padding: 0.75rem 1.5rem;
-      border-radius: 50px;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
       font-weight: 700;
-      text-decoration: none;
-      transition: 0.2s ease;
+      font-size: 0.95rem;
+      transition: transform 0.2s ease, background-color 0.2s ease;
       cursor: pointer;
     }
-    .btn-primary {
-      background: var(--primary);
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-call {
+      background-color: var(--primary);
       color: var(--white);
     }
-    .btn-primary:hover {
-      background: var(--primary-dark);
+
+    .btn-call:hover {
+      background-color: var(--primary-dark);
     }
+
     .btn-whatsapp {
-      background: var(--accent);
+      background-color: var(--whatsapp);
       color: var(--white);
     }
+
     .btn-whatsapp:hover {
-      filter: brightness(0.9);
+      background-color: var(--whatsapp-dark);
     }
 
     /* Hero Section */
     .hero {
-      padding: 4rem 0 3rem;
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 60%, #0369a1 100%);
+      color: var(--white);
+      padding: 72px 0;
       text-align: center;
     }
-    .badge {
-      display: inline-block;
-      background: #e0f2fe;
-      color: var(--primary);
-      padding: 0.35rem 1rem;
-      border-radius: 20px;
-      font-size: 0.85rem;
-      font-weight: 700;
-      margin-bottom: 1rem;
-    }
+
     .hero h1 {
-      font-size: 2.75rem;
-      line-height: 1.2;
-      margin-bottom: 1rem;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
       font-weight: 800;
+      margin-bottom: 16px;
+      line-height: 1.35;
     }
-    .hero h1 span {
-      color: var(--primary);
-    }
+
     .hero p {
-      max-width: 600px;
-      margin: 0 auto 2rem;
-      color: var(--text-muted);
-      font-size: 1.1rem;
+      max-width: 720px;
+      margin: 0 auto 28px;
+      font-size: 1.08rem;
+      color: #e0f2fe;
     }
-    .cta-group {
+
+    .hero-buttons {
       display: flex;
       justify-content: center;
-      gap: 1rem;
       flex-wrap: wrap;
+      gap: 14px;
     }
 
-    /* Banner */
-    .banner {
-      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-      color: var(--white);
-      border-radius: 16px;
-      padding: 1.5rem 2rem;
-      margin: 2rem 0 4rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 1rem;
+    /* Sections */
+    section {
+      padding: 64px 0;
     }
 
-    /* Section Global */
     .section-title {
       text-align: center;
-      margin-bottom: 2.5rem;
+      margin-bottom: 40px;
     }
+
     .section-title h2 {
-      font-size: 2rem;
+      font-size: 1.9rem;
       font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 8px;
     }
+
     .section-title p {
       color: var(--text-muted);
+      font-size: 1rem;
     }
 
-    /* Services Grid */
-    .grid {
+    .grid-3 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 1.5rem;
-      margin-bottom: 4rem;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
     }
+
     .card {
-      background: var(--white);
-      border: 1px solid var(--card-border);
-      border-radius: 12px;
-      padding: 1.5rem;
-      text-align: right;
-      box-shadow: var(--shadow-sm);
-      transition: transform 0.2s, box-shadow 0.2s;
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
     }
-    .card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-md);
-    }
-    .card-icon {
-      font-size: 2rem;
-      color: var(--primary);
-      margin-bottom: 0.5rem;
-    }
+
     .card h3 {
       font-size: 1.2rem;
-      margin-bottom: 0.5rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 10px;
     }
+
     .card p {
       color: var(--text-muted);
-      font-size: 0.9rem;
+      font-size: 0.96rem;
     }
 
-    /* Features List */
-    .features-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 1rem;
-      margin-bottom: 4rem;
-    }
-    .feature-item {
-      background: var(--white);
-      padding: 1.25rem;
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      border: 1px solid var(--card-border);
-    }
-    .feature-icon {
-      background: #ecfdf5;
-      color: var(--accent);
-      width: 32px;
-      height: 32px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 50%;
-      font-weight: bold;
-    }
-
-    /* CTA Section */
-    .contact-cta {
-      background: var(--white);
-      border: 1px solid var(--card-border);
+    /* Contact Box */
+    .contact-box {
+      background-color: var(--white);
+      border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 3rem 1.5rem;
+      padding: 36px 24px;
       text-align: center;
-      margin-bottom: 4rem;
-    }
-    .contact-cta h2 {
-      font-size: 2rem;
-      margin-bottom: 0.5rem;
-    }
-    .contact-cta p {
-      color: var(--text-muted);
-      margin-bottom: 1.5rem;
+      box-shadow: var(--shadow);
     }
 
-    /* Floating Quick Bar */
-    .floating-bar {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      z-index: 100;
+    .contact-box h2 {
+      color: var(--primary);
+      font-size: 1.75rem;
+      margin-bottom: 10px;
     }
-    .floating-btn {
-      width: 50px;
-      height: 50px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: white;
-      text-decoration: none;
-      box-shadow: var(--shadow-md);
-      font-size: 1.2rem;
+
+    .contact-box p {
+      color: var(--text-muted);
+      margin-bottom: 24px;
     }
 
     /* Footer */
     footer {
-      background: var(--white);
-      border-top: 1px solid var(--card-border);
-      padding: 2rem 0;
+      background-color: var(--primary-dark);
+      color: #cbd5e1;
       text-align: center;
-      font-size: 0.85rem;
-      color: var(--text-muted);
+      padding: 24px 0;
+      font-size: 0.92rem;
     }
 
-    @media (max-width: 600px) {
-      .hero h1 { font-size: 2rem; }
-      nav { display: none; }
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        padding: 52px 0;
+      }
     }
   </style>
 </head>
 <body>
-
-  <!-- شريط التنقل العلوي -->
   <header>
     <div class="container nav-wrapper">
-      <a href="#top" class="logo">
-        نظافة وتعقيم
-        <small>خدمة تليق ببيتك</small>
-      </a>
-      <nav>
-        <a href="#services">خدماتنا</a>
-        <a href="#benefits">مميزاتنا</a>
-      </nav>
-      <a href="tel:0567102425" class="btn btn-primary">اتصل الآن ☎</a>
+      <a href="#top" class="brand">مؤسسة الدرع</a>
+      <ul class="nav-links">
+        <li><a href="#services">خدماتنا</a></li>
+        <li><a href="#features">لماذا نحن</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="tel:+971500000000" class="btn btn-call">اتصل الآن</a>
+        <a href="https://wa.me/971500000000" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">واتساب</a>
+      </div>
     </div>
   </header>
 
-  <main class="container">
-    <!-- القسم الترويجي الرئيسي -->
-    <section class="hero" id="top">
-      <span class="badge">● خدمة موثوقة داخل الرياض</span>
-      <h1>نظافة بيتك<br><span>تبدأ من هنا</span></h1>
-      <p>غسيل احترافي للفلل والشقق والسجاد والمجالس داخل الرياض، مع التعقيم والتعطير بعناية واهتمام بكل تفصيلة.</p>
-      <div class="cta-group">
-        <a href="https://wa.me/966598928542" target="_blank" class="btn btn-whatsapp">تواصل واتساب ↗</a>
-        <a href="tel:0598928542" class="btn btn-primary">اتصال مباشر ☎</a>
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <h1>تسليك المجاري وشفط البيارات في الإمارات</h1>
+        <p>
+          استجابة سريعة على مدار 24 ساعة بأحدث معدات الضغط العالي وصهاريج الشفط للمنازل والفلل والمنشآت التجارية في جميع أنحاء الإمارات.
+        </p>
+        <div class="hero-buttons">
+          <a href="https://wa.me/971500000000" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">طلب خدمة عبر واتساب</a>
+          <a href="tel:+971500000000" class="btn btn-call">اتصال مباشر للطوارئ</a>
+        </div>
       </div>
     </section>
 
-    <!-- شريط العرض -->
-    <div class="banner">
-      <div>
-        <h3>عرض خاص لفترة محدودة</h3>
-        <p>احجز موعدك اليوم واستمتع بالفرق واللمعان</p>
-      </div>
-      <div>
-        <strong>أسعار منافسة</strong>
-      </div>
-    </div>
-
-    <!-- الخدمات -->
     <section id="services">
-      <div class="section-title">
-        <h2>خدماتنا في مكان واحد</h2>
-        <p>حلول نظافة متكاملة للبيت والمجلس وكل زاوية تحتاج عناية</p>
-      </div>
-      <div class="grid">
-        <div class="card">
-          <div class="card-icon">🏠</div>
-          <h3>غسيل فلل</h3>
-          <p>تنظيف شامل للمساحات الكبيرة والمباني المستقلة بكل عناية وإتقان.</p>
+      <div class="container">
+        <div class="section-title">
+          <h2>خدماتنا الأساسية</h2>
+          <p>حلول متكاملة وسريعة لمعالجة انسدادات الصرف الصحي والبيارات</p>
         </div>
-        <div class="card">
-          <div class="card-icon">🏢</div>
-          <h3>غسيل شقق</h3>
-          <p>نظافة مرتبة وسريعة تناسب احتياجات وتفاصيل شقتك.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon">🧼</div>
-          <h3>غسيل سجاد</h3>
-          <p>إزالة تامة للبقع والأوساخ واستعادة النضارة والألوان الأصلية.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon">✨</div>
-          <h3>غسيل مجالس</h3>
-          <p>تنظيف، تعقيم، وتعطير لأطقم الكنب والمجالس لتظهر بمظهر فاخر.</p>
+        <div class="grid-3">
+          <article class="card">
+            <h3>تسليك المجاري بالضغط</h3>
+            <p>إزالة الانسدادات والرواسب الدهنية من خطوط الصرف والمطابخ والحمامات بكفاءة عالية دون تكسير.</p>
+          </article>
+          <article class="card">
+            <h3>شفط البيارات والمياه</h3>
+            <p>توفير صهاريج شفط مجهزة لسحب مياه البيارات والمجاري والتخلص منها بطرق آمنة ونظيفة.</p>
+          </article>
+          <article class="card">
+            <h3>صيانة دورية وفحص</h3>
+            <p>فحص شبكات الصرف ومعالجة الروائح والارتدادات قبل تفاقم المشكلة في المنازل والمنشآت.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- المميزات -->
-    <section id="benefits">
-      <div class="section-title">
-        <h2>لماذا تختارنا؟</h2>
-        <p>نحرص على أن تكون النتيجة واضحة ومبهرة من أول نظرة</p>
-      </div>
-      <div class="features-grid">
-        <div class="feature-item">
-          <div class="feature-icon">✓</div>
-          <div><strong>تعقيم فعّال</strong><br><small>اهتمام كامل بالصحة</small></div>
+    <section id="features">
+      <div class="container">
+        <div class="section-title">
+          <h2>لماذا تختار مؤسسة الدرع؟</h2>
+          <p>التزام بالمواعيد ودقة في التنفيذ في مختلف مناطق الإمارات</p>
         </div>
-        <div class="feature-item">
-          <div class="feature-icon">✓</div>
-          <div><strong>تعطير منعش</strong><br><small>رائحة جميلة تدوم</small></div>
-        </div>
-        <div class="feature-item">
-          <div class="feature-icon">✓</div>
-          <div><strong>دقة واهتمام</strong><br><small>عناية بأدق التفاصيل</small></div>
-        </div>
-        <div class="feature-item">
-          <div class="feature-icon">✓</div>
-          <div><strong>مواعيد مرنة</strong><br><small>نلائم وقتك المناسب</small></div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>خدمة 24 ساعة</h3>
+            <p>فرق عمل جاهزة للتدخل الفوري في حالات الطوارئ طوال أيام الأسبوع.</p>
+          </article>
+          <article class="card">
+            <h3>معدات حديثة</h3>
+            <p>أجهزة تسليك متطورة وصهاريج شفط عالية القدرة لإنجاز العمل بسرعة ونظافة.</p>
+          </article>
+          <article class="card">
+            <h3>أسعار واضحة ومناسبة</h3>
+            <p>تقدير واضح للخدمة قبل البدء مع حرص كامل على إرضاء العملاء.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- بطاقة الدعوة للتواصل -->
-    <section class="contact-cta">
-      <h2>جاهز لبيت أنظف وأجمل؟</h2>
-      <p>اتصل بنا أو تواصل فوراً عبر واتساب لنصلك بأسرع وقت</p>
-      <div class="cta-group">
-        <a href="tel:05698928542" class="btn btn-primary">اتصل ☎</a>
-        <a href="https://wa.me/966598928542" target="_blank" class="btn btn-whatsapp">واتساب مباشر ↗</a>
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <h2>هل تواجه انسداداً طارئاً الآن؟</h2>
+          <p>تواصل معنا مباشرة عبر الهاتف أو واتساب لتحديد موقعك وإرسال أقرب فريق عمل.</p>
+          <div class="hero-buttons">
+            <a href="https://wa.me/971500000000" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">تواصل واتساب الآن</a>
+            <a href="tel:+971500000000" class="btn btn-call">اتصل بنا الآن</a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <!-- الأزرار العائمة للتواصل السريع -->
-  <div class="floating-bar">
-    <a href="https://wa.me/966598928542" target="_blank" class="floating-btn" style="background-color: #25d366;" title="واتساب">💬</a>
-    <a href="tel:966598928542" class="floating-btn" style="background-color: var(--primary);" title="اتصال">📞</a>
-  </div>
-
-  <!-- التذييل -->
   <footer>
     <div class="container">
-      <p>© سعدالعدوي  | نخدمكم في كافة أحياء الرياض</p>
+      <p>جميع الحقوق محفوظة &copy; مؤسسة الدرع لخدمات تسليك المجاري وشفط البيارات - الإمارات</p>
     </div>
   </footer>
-
 </body>
 </html>
