@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="مؤسسة الدرع لخدمات تسليك المجاري وشفط البيارات في الإمارات على مدار 24 ساعة بسرعة واستجابة فورية." />
+  <meta name="description" content="مؤسسة الدرع لخدمات تسليك المجاري وشفط البيارات والنظافة في الإمارات على مدار 24 ساعة." />
   <title>مؤسسة الدرع | لخدمات تسليك المجاري وشفط البيارات في الإمارات</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -12,7 +12,7 @@
     :root {
       --primary: #0f3d5e;
       --primary-dark: #09273d;
-      --accent: #0ea5e9;
+      --accent: #0284c7;
       --whatsapp: #16a34a;
       --whatsapp-dark: #15803d;
       --bg-light: #f8fafc;
@@ -45,6 +45,11 @@
       color: inherit;
     }
 
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
     .container {
       width: 100%;
       max-width: 1140px;
@@ -66,7 +71,7 @@
       align-items: center;
       justify-content: space-between;
       min-height: 74px;
-      gap: 16px;
+      gap: 14px;
       flex-wrap: wrap;
     }
 
@@ -184,7 +189,7 @@
 
     .grid-3 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
       gap: 24px;
     }
 
@@ -192,15 +197,28 @@
       background-color: var(--white);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 26px;
+      overflow: hidden;
       box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 22px;
+      flex: 1;
     }
 
     .card h3 {
       font-size: 1.2rem;
       font-weight: 700;
       color: var(--primary);
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     .card p {
@@ -227,6 +245,15 @@
     .contact-box p {
       color: var(--text-muted);
       margin-bottom: 24px;
+    }
+
+    .phone-highlight {
+      display: inline-block;
+      direction: ltr;
+      font-weight: 800;
+      color: var(--primary);
+      font-size: 1.15rem;
+      margin: 0 4px;
     }
 
     /* Footer */
@@ -259,8 +286,8 @@
         <li><a href="#contact">تواصل معنا</a></li>
       </ul>
       <div class="header-actions">
-        <a href="tel:+971500000000" class="btn btn-call">اتصل الآن</a>
-        <a href="https://wa.me/971500000000" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">واتساب</a>
+        <a href="tel:0501045500" class="btn btn-call">اتصل الآن</a>
+        <a href="https://wa.me/971501045500" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">واتساب</a>
       </div>
     </div>
   </header>
@@ -273,8 +300,8 @@
           استجابة سريعة على مدار 24 ساعة بأحدث معدات الضغط العالي وصهاريج الشفط للمنازل والفلل والمنشآت التجارية في جميع أنحاء الإمارات.
         </p>
         <div class="hero-buttons">
-          <a href="https://wa.me/971500000000" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">طلب خدمة عبر واتساب</a>
-          <a href="tel:+971500000000" class="btn btn-call">اتصال مباشر للطوارئ</a>
+          <a href="https://wa.me/971501045500" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">طلب خدمة عبر واتساب</a>
+          <a href="tel:0501045500" class="btn btn-call">اتصال مباشر للطوارئ</a>
         </div>
       </div>
     </section>
@@ -283,20 +310,29 @@
       <div class="container">
         <div class="section-title">
           <h2>خدماتنا الأساسية</h2>
-          <p>حلول متكاملة وسريعة لمعالجة انسدادات الصرف الصحي والبيارات</p>
+          <p>حلول متكاملة وسريعة لمعالجة انسدادات الصرف الصحي والبيارات والنظافة</p>
         </div>
         <div class="grid-3">
           <article class="card">
-            <h3>تسليك المجاري بالضغط</h3>
-            <p>إزالة الانسدادات والرواسب الدهنية من خطوط الصرف والمطابخ والحمامات بكفاءة عالية دون تكسير.</p>
+            <img src="https://files.cdn-files-a.com/uploads/9630281/800_66cb9affc55ab.png" alt="تسليك المجاري وشفط البيارات" class="card-img" />
+            <div class="card-body">
+              <h3>تسليك المجاري وشفط البيارات</h3>
+              <p>إزالة الانسدادات والرواسب وشفط مياه البيارات والصرف الصحي بكفاءة عالية وسرعة استجابة.</p>
+            </div>
           </article>
           <article class="card">
-            <h3>شفط البيارات والمياه</h3>
-            <p>توفير صهاريج شفط مجهزة لسحب مياه البيارات والمجاري والتخلص منها بطرق آمنة ونظيفة.</p>
+            <img src="https://www.forsank.com/assets/img/sofa-cleaning/main-sofa-carpet-cleaning-company-in-hail.webp" alt="تنظيف وتعقيم المجالس والسجاد" class="card-img" />
+            <div class="card-body">
+              <h3>تنظيف وتعقيم المجالس والسجاد</h3>
+              <p>تنظيف عميق وتعقيم للكنب والمجالس والسجاد لإعادة المظهر النظيف والرائحة المنعشة.</p>
+            </div>
           </article>
           <article class="card">
-            <h3>صيانة دورية وفحص</h3>
-            <p>فحص شبكات الصرف ومعالجة الروائح والارتدادات قبل تفاقم المشكلة في المنازل والمنشآت.</p>
+            <img src="https://files.cdn-files-a.com/uploads/9630281/800_66cb9affc55ab.png" alt="صيانة دورية وفحص شبكات الصرف" class="card-img" />
+            <div class="card-body">
+              <h3>صيانة دورية وفحص الشبكات</h3>
+              <p>فحص خطوط الصرف ومعالجة الانسدادات المتكررة والارتدادات قبل تفاقمها في المنازل والمنشآت.</p>
+            </div>
           </article>
         </div>
       </div>
@@ -310,16 +346,22 @@
         </div>
         <div class="grid-3">
           <article class="card">
-            <h3>خدمة 24 ساعة</h3>
-            <p>فرق عمل جاهزة للتدخل الفوري في حالات الطوارئ طوال أيام الأسبوع.</p>
+            <div class="card-body">
+              <h3>خدمة 24 ساعة</h3>
+              <p>فرق عمل جاهزة للتدخل الفوري في حالات الطوارئ طوال أيام الأسبوع.</p>
+            </div>
           </article>
           <article class="card">
-            <h3>معدات حديثة</h3>
-            <p>أجهزة تسليك متطورة وصهاريج شفط عالية القدرة لإنجاز العمل بسرعة ونظافة.</p>
+            <div class="card-body">
+              <h3>معدات حديثة</h3>
+              <p>أجهزة تسليك متطورة وصهاريج شفط عالية القدرة لإنجاز العمل بسرعة ونظافة.</p>
+            </div>
           </article>
           <article class="card">
-            <h3>أسعار واضحة ومناسبة</h3>
-            <p>تقدير واضح للخدمة قبل البدء مع حرص كامل على إرضاء العملاء.</p>
+            <div class="card-body">
+              <h3>أسعار واضحة ومناسبة</h3>
+              <p>تقدير واضح للخدمة قبل البدء مع حرص كامل على إرضاء العملاء.</p>
+            </div>
           </article>
         </div>
       </div>
@@ -329,10 +371,10 @@
       <div class="container">
         <div class="contact-box">
           <h2>هل تواجه انسداداً طارئاً الآن؟</h2>
-          <p>تواصل معنا مباشرة عبر الهاتف أو واتساب لتحديد موقعك وإرسال أقرب فريق عمل.</p>
+          <p>تواصل معنا مباشرة عبر الهاتف أو واتساب على الرقم <span class="phone-highlight">0501045500</span> لإرسال أقرب فريق عمل.</p>
           <div class="hero-buttons">
-            <a href="https://wa.me/971500000000" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">تواصل واتساب الآن</a>
-            <a href="tel:+971500000000" class="btn btn-call">اتصل بنا الآن</a>
+            <a href="https://wa.me/971501045500" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">تواصل واتساب الآن</a>
+            <a href="tel:0501045500" class="btn btn-call">اتصل بنا الآن</a>
           </div>
         </div>
       </div>
